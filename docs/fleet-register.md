@@ -25,9 +25,8 @@ Status values used here:
 
 | Item | Status | Where |
 |---|---|---|
-| Payload standard (third-year project) | Recovered draft — spec, archived Fusion export, Python CAD | [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) |
-| Avionics plate standard (third-year project) | Recovered draft — spec; CAD shared via payload-standard | [`avionics-plate-standard`](https://github.com/viterbo-hawkworks/avionics-plate-standard) |
-| Pixhawk 6X carrier PCB (KiCad) | Unfinished; KiCad files not yet recovered (mechanical Avionics Plate *was* recovered in Fusion 360) | [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) |
+| Payload & avionics plate standards (third-year project) | Published — combined spec, original Fusion 360 files, Python CAD, exports | [`avionics-standards`](https://github.com/viterbo-hawkworks/avionics-standards) |
+| Pixhawk 6X carrier PCB (KiCad) | Unfinished; KiCad files not yet uploaded (the mechanical plates are documented in `avionics-standards`) | [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) |
 
 ## Still missing from this register
 

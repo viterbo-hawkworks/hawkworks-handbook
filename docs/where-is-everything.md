@@ -8,9 +8,8 @@
 |---|---|---|
 | [`.github`](https://github.com/viterbo-hawkworks/.github) | Live | Organization profile / front page |
 | [`hawkworks-handbook`](https://github.com/viterbo-hawkworks/hawkworks-handbook) | Live | Program history, naming, fleet register, custody, open questions, handover |
-| [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Recovered (draft) | Recovered requirements, archived Fusion export, CadQuery model and downloadable STEP/STL exports |
-| [`avionics-plate-standard`](https://github.com/viterbo-hawkworks/avionics-plate-standard) | Recovered (draft) | Recovered Avionics Plate requirements (companion to payload-standard) |
-| [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Stub | The unfinished KiCad Pixhawk 6X carrier PCB and its design log — KiCad files still unrecovered |
+| [`avionics-standards`](https://github.com/viterbo-hawkworks/avionics-standards) | Published | Combined third-year payload + avionics plate standard: specification, original Fusion 360 files, CadQuery model, STEP/STL exports |
+| [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Stub | The unfinished KiCad Pixhawk 6X carrier PCB and its design log — KiCad files not yet uploaded |
 | [`hw-600`](https://github.com/viterbo-hawkworks/hw-600) | Stub | Everything specific to HW-600 |
 | [`hw-601`](https://github.com/viterbo-hawkworks/hw-601) | Stub | Everything specific to HW-601 |
 | [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Stub | Planned design and parts inventory for the unbuilt HW-602 |
@@ -25,7 +24,7 @@
 ### How to choose where something goes
 
 - **One airframe only?** → that airframe's repo.
-- **Rule or interface shared by several airframes (e.g. payload mounting, avionics plate layout)?** → the matching standards repo.
+- **Rule or interface shared across aircraft (payload mounting, avionics plate layout)?** → `avionics-standards`.
 - **The carrier PCB itself (schematic, layout, BOM, fab outputs)?** → `avionics-plate`.
 - **Program-wide history, naming, custody, people, or "where is X"?** → this handbook.
 - **Raw material straight from a drive/email/scanner, not yet sorted?** → the planned archive repo; link it from the relevant repo afterwards.
@@ -46,7 +45,7 @@
 | HW-630 | TBC | TBC | TBC | |
 | HW-800 | TBC | TBC | TBC | |
 | KiCad avionics plate project | TBC | TBC | TBC | Unknown which computer/account holds it |
-| Fusion 360 export "Viterbo Payload Standard" (STEP, F3Z, ZIP) | Archived in [`payload-standard/source/fusion-export-2026-12-25/`](https://github.com/viterbo-hawkworks/payload-standard/tree/main/source/fusion-export-2026-12-25) | Jon Fortney | Original files (corrected 02:31 export) | Includes Bottom Plate, Avionics Plate, sleeves, standoffs, M3 inserts; supersedes 02:16 export which lacked the Bottom Plate connector holes |
+| Fusion 360 export "Viterbo Payload Standard" (STEP, F3Z, ZIP) | Archived in [`avionics-standards/source/fusion-export-2026-12-25/`](https://github.com/viterbo-hawkworks/avionics-standards/tree/main/source/fusion-export-2026-12-25) | Jon Fortney | Original files (corrected 02:31 export) | Includes Bottom Plate, Avionics Plate, sleeves, standoffs, M3 inserts; supersedes 02:16 export which lacked the Bottom Plate connector holes |
 | Old reports, slides, photos, flight logs | TBC | TBC | TBC | |
 
 ## Known sources to recover from

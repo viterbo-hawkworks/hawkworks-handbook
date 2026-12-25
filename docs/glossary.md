@@ -14,9 +14,9 @@
 | **HW-800** | Early octocopter. |
 | **HW-610 / HW-620 / HW-630** | The three third-year team aircraft rebuilt from the HW-600 project. |
 | **Third-year project** | The project that turned the HW-600s into HW-610/620/630 and introduced the payload standard, avionics plate standard, Pixhawk 6X, and carrier PCB. Exact year/course TBC. |
-| **Payload standard** | The interface standard introduced by the third-year project for mounting and connecting payloads. See `payload-standard`. |
-| **Avionics plate standard** | The standard introduced alongside the payload standard describing the avionics plate. See `avionics-plate-standard`. |
-| **Avionics plate** | The plate that carries/organises avionics in the aircraft. Standard definition of the plate TBC. |
+| **Payload standard** | Part A of the combined standard in `avionics-standards`: the Bottom Plate and its diagonal mounting grid for mounting and connecting payloads. |
+| **Avionics plate standard** | Part B of the combined standard in `avionics-standards`: the rounded-diamond Avionics Plate and its cut-outs and hole patterns. |
+| **Avionics plate** | The plate that carries/organises avionics in the aircraft; geometry documented in `avionics-standards` (Part B). |
 | **Pixhawk 6X** | The flight controller adopted for the third-year HW-6XX upgrade. |
 | **Carrier board** | The PCB meant to carry the Pixhawk 6X and double as the avionics plate (the `avionics-plate` project). |
 | **Payload** | Whatever the aircraft carries for a mission; its interface is governed by the payload standard. |
