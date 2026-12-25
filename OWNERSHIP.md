@@ -4,7 +4,7 @@
 **Intended home:** Viterbo University (HAWK WORKS program)
 **Created:** 2026-12-25
 
-This GitHub organization (`viterbo-hawkworks`) was created by an alumnus so the HAWK WORKS drone-record could stop depending on any one person's memory or hard drive. It is **not yet an official Viterbo University repository** and has no formal relationship with the university at this time. HAWK WORKS itself is Viterbo University's interdisciplinary innovation and capstone program; this organization preserves its drone and avionics project stream.
+This GitHub organization (`viterbo-hawkworks`) was created by an alumnus so the HAWK WORKS project record would not depend on one person's memory or hard drive. It is **not yet an official Viterbo University repository** and has no formal relationship with the university at this time. HAWK WORKS is Viterbo University's interdisciplinary innovation and capstone program; this organization is its project record, starting with the drone and avionics stream.
 
 ## What we want to happen
 
