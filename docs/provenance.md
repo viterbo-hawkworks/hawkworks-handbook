@@ -6,7 +6,7 @@ This page records where the content of this repository came from, so future read
 
 | Date | Source | What it covers | Reliability |
 |---|---|---|---|
-| 2026-12-25 | Jon Fortney, HawkWorks alumnus and creator of the third-year payload/avionics design, in conversation while the organization was set up | Program outline, fleet list (HW-600/601/602/400/401/610/620/630/800), naming rule, existence of the payload and avionics plate standards, Pixhawk 6X upgrade, unfinished KiCad avionics plate, general problem of lost continuity, likely earlier AV-500 name | First-hand account; program outline not yet checked against other documents or hardware |
+| 2026-12-25 | Jon Fortney, HawkWorks alumnus and creator of the third-year payload/avionics design, in conversation while the organization was set up | Program outline, fleet list (HW-600/601/602/400/401/610/620/630/800), naming rule, design intent and required-vs-reference classification for the Payload Standard, Pixhawk 6X upgrade, unfinished KiCad avionics plate, general problem of lost continuity, likely earlier AV-500 name | First-hand account; program outline not yet checked against other documents or hardware |
 | 2026-12-25 | **Original Fusion 360 export "Viterbo Payload Standard"** (corrected export 02:31; `.step`, `.f3z`, `.zip` archived in `payload-standard/source/fusion-export-2026-12-25/`) | Full geometry of the payload/avionics plate assembly: Bottom Plate, Avionics Plate, sleeves, press-fit standoffs, M3 press-fit inserts; specification and CadQuery model in `payload-standard` | Designer's original CAD files; dimensions extracted directly and cross-checked with the Python model; physical hardware not yet measured |
 
 ## What has not been checked

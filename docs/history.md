@@ -8,12 +8,12 @@ HawkWorks is Viterbo University's student drone program. At some point early air
 
 ## Phase 1 — HW-600 and HW-800
 
-The drone program's known starting point is two aircraft:
+In the first year of drones, there were three teams: **two drone teams**, each with its own requirements and budget, which built:
 
 - **HW-600** — 6-propeller airframe (hexacopter).
 - **HW-800** — 8-propeller airframe (octocopter).
 
-These are the aircraft later generations refer to as the early fleet. Build dates, design details, and who worked on them are **[TBC]**.
+Jon Fortney was on the **payload team ("Team Guppy")**. A major pain point was that the payload team effectively had to build to two entirely different hardware setups. Removing that frustration motivated the third-year **Payload Standard**. Build dates, detailed designs, and team rosters are **[TBC]**.
 
 ## Phase 2 — More 6XX, training aircraft, and a plane that never flew
 
@@ -33,10 +33,10 @@ The main third-year project was to take the **HW-600** aircraft and turn them in
 
 Three different student teams each produced one aircraft, so the three examples were effectively competing designs built to a shared project brief. **[TBC: exact course, competition, year, and what each team's distinguishing design was.]**
 
-The project introduced or required:
+Jon Fortney was a student instructor for the drone section of third-year systems engineering. The project introduced or required:
 
 - the new **Payload Standard** (which includes the Avionics Plate) — see [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard);
-- an upgrade of the flight controller to the **Pixhawk 6X**;
+- an upgrade of the flight controller to the **Pixhawk 6X** — the standard itself is flight-controller agnostic, but the reference design is built around the well-documented, open-source Holybro Pixhawk 6X; four 6X units with standard carriers were bought for the project;
 - an unfinished KiCad **avionics plate PCB** intended to act as both the Pixhawk 6X carrier and the avionics plate — see [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate).
 
 **[TBC]** whether all three HW-610/620/630 aircraft were rebuilt from original HW-600 airframes or whether any new airframes were built; what happened to the aircraft and parts after the project; and whether any later HawkWorks work continued the numbering.
