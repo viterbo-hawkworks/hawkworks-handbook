@@ -10,7 +10,7 @@
 - **Full name / acronym:** **Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success (HAWK WORKS)**. Use the full expansion on first mention on major pages, then HAWK WORKS.
 - **Code, URLs, and filenames:** keep lowercase — `viterbo-hawkworks`, `hawkworks-handbook`, `hawkworks-wordmark-white.svg`. Repository names do not change.
 - **Not:** HawkWorks, HAWKWORKS, Hawk Works, or Hawkworks in new or edited prose. Keep those spellings only when quoting an old document or recording an earlier name.
-- **HAWK WORKS is bigger than drones.** It is Viterbo's interdisciplinary innovation and capstone program and the brand under which Viterbo engineering projects are built. This GitHub organization preserves one project stream within it: the drone and avionics work. Do not call HAWK WORKS "the student drone program"; say "HAWK WORKS is Viterbo University's interdisciplinary innovation and capstone program" and describe this organization as the record of its drone and avionics project stream.
+- **HAWK WORKS is bigger than drones.** It is Viterbo's interdisciplinary innovation and capstone program and the brand under which Viterbo engineering projects are built. This GitHub organization is the home for **all HAWK WORKS project records** — the drone and avionics work, the ELeMEnt-Health trishaw, the Skinner box, and future projects. Do not call HAWK WORKS "the student drone program"; say "HAWK WORKS is Viterbo University's interdisciplinary innovation and capstone program" and describe the organization as the record of HAWK WORKS projects, of which the drone and avionics stream is one.
 - **Voice:** bold, warm, forward-thinking, and plain-spoken. Viterbo's brand themes are Franciscan and spiritual, whole person, welcoming, and bold; HAWK WORKS communications should feel inspirational, friendly, and practical. Write so the next student can act on it. Say what is known, mark what is not with **TBC**, and avoid hype.
 
 ### The name in one paragraph
@@ -130,7 +130,10 @@ Banner eyebrows and subtitles follow the repository type:
 - Airframe class repo: `HAWK WORKS · AIRFRAME CLASS`
 - Individual aircraft unit folder inside a class repo: `HAWK WORKS · AIRCRAFT RECORD`
 - Standards and references: `HAWK WORKS · ENGINEERING STANDARD` or `ENGINEERING REFERENCE`
+- Other HAWK WORKS projects (trishaw, Skinner box, etc.): `HAWK WORKS · PROJECT RECORD`
 - Program: `VITERBO UNIVERSITY · HAWK WORKS`
+
+New project repositories follow the same banner and footer pattern with their own project title, and are added to the project-stream tables in the handbook README and [Where is everything](where-is-everything.md).
 
 ## 3D viewers
 
@@ -192,4 +195,4 @@ The masthead uses the white lockup on Navy. Red appears only as an accent on whi
 - [ ] Navy primary, Red accent, Flood Blue secondary only; 55° angles in graphics.
 - [ ] Two viewer brand SVGs in `assets/brand/` and `brand` (including `theme`) in `viewer.json` if the repo has a 3D viewer.
 - [ ] Brand assets are attributed to Viterbo University and not given an open-source license.
-- [ ] Note whether the repo is live, stub, archived, or planned in the handbook's [Where is everything](where-is-everything.md).
+- [ ] Note whether the repo is live, stub, archived, or planned in the handbook's [Where is everything](where-is-everything.md), and add the project to the project-stream table in the handbook README if it is a new HAWK WORKS stream.

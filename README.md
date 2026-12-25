@@ -6,7 +6,7 @@
 
 **Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success**
 
-Program-wide record for Viterbo University **HAWK WORKS** and, in detail, the **drone and avionics project stream** within it: what the aircraft were, how they are named, where things are, what is still unclear, and how the organization is handed over to Viterbo.
+Program-wide record for Viterbo University **HAWK WORKS** and **all of its project streams** — the drone and avionics work, the **ELeMEnt-Health trishaw**, the **Skinner box** project, and whatever comes next. This handbook ties the projects together: what they were, how things are named, where the records live, what is still unclear, and how the organization is handed over to Viterbo.
 
 ## What HAWK WORKS is
 
@@ -16,7 +16,7 @@ HAWK WORKS projects sit inside the engineering, applied math and analytics, and 
 
 The name began as a nickname from **Richard Harned**, a retired Viterbo engineering professor with a Navy test-pilot and engineering background, inspired by Lockheed's **Skunk Works**. At Viterbo, home of the **V-Hawks**, "Hawk" + "Works" stuck; the formal backronym came later. Read the full story in [Name origin](docs/name-origin.md) and the official program summary on [Viterbo's HAWK WORKS page](https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works).
 
-> **Scope of this GitHub organization.** These repositories preserve the **drone and avionics project stream** of HAWK WORKS — the payload standard, the Pixhawk carrier work, and the HW-400 through HW-800 aircraft. HAWK WORKS itself is broader than drones. The organization is maintained by alumni as an interim custodian and is **not yet an official Viterbo University account**; see [OWNERSHIP.md](OWNERSHIP.md).
+> **Scope of this GitHub organization.** This is the home for **HAWK WORKS project records — not just avionics or drones**. The drone and avionics project stream is the most complete today: the payload standard, the Pixhawk carrier work, and the HW-400 through HW-800 aircraft. The **ELeMEnt-Health trishaw** and **Skinner box** project records are being added next, and future HAWK WORKS projects belong here too. The organization is maintained by alumni as an interim custodian and is **not yet an official Viterbo University account**; see [OWNERSHIP.md](OWNERSHIP.md).
 
 ## Start here
 
@@ -32,7 +32,18 @@ The name began as a nickname from **Richard Harned**, a retired Viterbo engineer
 | [Ownership and handover](OWNERSHIP.md) | Interim custodian and how Viterbo takes over |
 | [Decisions](docs/decisions/README.md) and [Provenance](docs/provenance.md) | Why things are the way they are, and where the information came from |
 
-## Quick history of the drone stream
+## Project streams
+
+HAWK WORKS is broader than any one project. Each stream gets its own repository or repositories, with links and program-wide context collected here.
+
+| Project stream | What it is | Records |
+|---|---|---|
+| **Drone and avionics** | HW-400 through HW-800 fleet, Payload Standard, Pixhawk 6X carrier reference, unfinished avionics-plate PCB | **Live now** — see [Repositories](#repositories) and the [fleet register](docs/fleet-register.md) |
+| **ELeMEnt-Health trishaw** | Adaptive trishaw work with nursing, business, and engineering students and community partners such as Bethany St. Joseph Corporation | Public on the [official HAWK WORKS page](https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works); project records to be added here next |
+| **Skinner box** | HAWK WORKS project record | To be added here next |
+| **Other HAWK WORKS projects** | HAWK WORKS Connect, ARCH, RESULTS, HEAT, BE-SAFE, and future teams | Public on the official page; records not yet in this organization |
+
+## Quick history: drone and avionics stream
 
 - HAWK WORKS grew out of Viterbo's engineering capstone work; its first publicly listed projects (2021–22) were **ELeMEnt-Health** and **BE-SAFE**, followed by **HAWK WORKS Connect**, **ARCH**, **RESULTS**, and **HEAT**. The drone fleet is one project stream in that program.
 - In the first year of the drone stream, two teams built **HW-600** and **HW-800** to different requirements. The payload team ("Team Guppy") had to support two different hardware setups — friction that led to the Payload Standard.
@@ -55,9 +66,12 @@ The name began as a nickname from **Richard Harned**, a retired Viterbo engineer
 | [`hw-63x`](https://github.com/viterbo-hawkworks/hw-63x) | 6-prop class 3: HW-630 third-year team build |
 | [`hw-80x`](https://github.com/viterbo-hawkworks/hw-80x) | 8-prop class 0: HW-800 early octocopter |
 
+The repositories above cover the **drone and avionics** stream. Repositories for the **ELeMEnt-Health trishaw**, the **Skinner box**, and future HAWK WORKS projects will be listed here and in [Where is everything](docs/where-is-everything.md) as they are created.
+
 ## Keeping it useful
 
-- Each airframe class has one repo (`hw-<props><class>x`); aircraft-specific facts go in that aircraft's unit folder inside the class repo (for example `hw-60x/hw-600/` or `hw-61x/hw-610/`). Rules shared across the fleet go in `payload-standard`; program-wide notes go here.
+- **Project-specific facts go in that project's repo.** For drones, each airframe class has one repo (`hw-<props><class>x`) and aircraft-specific facts go in that aircraft's unit folder inside the class repo (for example `hw-60x/hw-600/` or `hw-61x/hw-610/`). Rules shared across the fleet go in `payload-standard`.
+- **Program-wide material goes here** — history, naming, brand, the project-stream index, and cross-project context.
 - Write **HAWK WORKS** in prose (two words, capitals); lowercase `hawkworks` stays in URLs, repo names, and filenames. See the [brand guide](docs/brand.md).
 - Leave **TBC** where something is unknown rather than guessing.
 - Record why a choice was made when it will matter later (see [docs/decisions](docs/decisions/README.md)).

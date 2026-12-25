@@ -21,6 +21,16 @@
 | `hawkworks-archive` *(planned)* | Not created | Raw, unmodified dumps of old files, scans, photos, and exports, kept separate from curated docs |
 | `avionics-plate-standard` | Archived | Redirect to `payload-standard`; the Avionics Plate is Part B of the Payload Standard |
 
+### Other HAWK WORKS project streams (to be added)
+
+This organization is for **all HAWK WORKS projects**, not just the drone and avionics stream. The next project records are expected here; repository names are TBC until they are created.
+
+| Project stream | Status | Where it should live |
+|---|---|---|
+| **ELeMEnt-Health trishaw** | Records coming next | Project repo name TBC; link it here and in the handbook README when created |
+| **Skinner box** | Records coming next | Project repo name TBC; link it here and in the handbook README when created |
+| **Other HAWK WORKS projects** (HAWK WORKS Connect, ARCH, RESULTS, HEAT, BE-SAFE, future teams) | Public on the [official HAWK WORKS page](https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works); records not yet in this organization | A project repo per project when records are ready; link it here |
+
 ### How to choose where something goes
 
 - **One aircraft (build, repairs, config, history, photos)?** → that aircraft's unit folder inside its class repo (for example `hw-60x/hw-600/` or `hw-61x/hw-610/`).
@@ -28,6 +38,7 @@
 - **Rule or interface shared across aircraft (payload mounting, avionics plate layout)?** → `payload-standard`.
 - **The carrier PCB itself (schematic, layout, BOM, fab outputs)?** → `avionics-plate`.
 - **Third-party hardware reference the carrier is designed against (Pixhawk 6X, PAB bus, baseboard pinouts)?** → `pixhawk-6x-reference`.
+- **A non-drone HAWK WORKS project (ELeMEnt-Health trishaw, Skinner box, etc.)?** → its own project repo when created; link it from this handbook and the organization README.
 - **Program-wide history, naming, brand, custody, people, or "where is X"?** → this handbook.
 - **Raw material straight from a drive/email/scanner, not yet sorted?** → the planned archive repo; link it from the relevant repo afterwards.
 

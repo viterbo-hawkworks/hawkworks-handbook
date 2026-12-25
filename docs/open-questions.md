@@ -39,6 +39,9 @@
 21. **What drone work, if any, is active within HAWK WORKS today?** The University program is active and publicly listed; the current status of the drone stream, its faculty sponsor, and existing storage are TBC.
 22. **Licensing:** what does Viterbo want, and do original contributors agree? This includes the documentation, CAD, and the original HAWK WORKS logo work.
 23. **What should be checked for privacy before publishing?** Student names, grades, personal contact details.
+24. **Where are the ELeMEnt-Health trishaw records?** CAD, drawings, prototype notes, photos, partner feedback, and which years and teams worked on it. These are expected to be added to the organization next.
+25. **What was the Skinner box project?** Course, team, year, research question, design files, results, and what should be public. These records are expected to be added next.
+26. **Which other HAWK WORKS projects should have public records here?** HAWK WORKS Connect, ARCH, RESULTS, HEAT, BE-SAFE, and future capstone teams are listed on the official program page; decide which records belong in this organization and where they live.
 
 ## Answered
 

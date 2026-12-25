@@ -10,7 +10,7 @@ The name came from **Richard Harned**, a retired Viterbo engineering professor w
 
 Publicly listed HAWK WORKS projects from 2021 onward include **ELeMEnt-Health** (adaptive trishaws with Bethany St. Joseph Corporation), **BE-SAFE** (floodplain ecology with Mississippi Valley Conservancy), **HAWK WORKS Connect** (volunteer coordination software), **ARCH** (Mayo Clinic Health System), **RESULTS** (support for unsheltered residents with the City of La Crosse), and **HEAT** (heat-exchanger alignment with Chart Energy and Chemical).
 
-The aircraft in this handbook belong to one HAWK WORKS project stream: the engineering drone and avionics projects. HAWK WORKS itself is broader than drones.
+The aircraft in this handbook belong to one HAWK WORKS project stream: the engineering drone and avionics projects. HAWK WORKS itself is broader than drones. This GitHub organization is the home for all HAWK WORKS project records; the ELeMEnt-Health trishaw, the Skinner box, and future projects will be added alongside the aircraft.
 
 ## Before the HW-6XX name
 

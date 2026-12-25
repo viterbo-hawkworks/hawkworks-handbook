@@ -34,6 +34,7 @@ HAWK WORKS was co-founded by **Dr. Emily Vanderfleet** and **Mr. Richard C. Harn
 - **It is not only drones.** The drone fleet documented in this GitHub organization is one project stream within HAWK WORKS. Other HAWK WORKS projects have included ELeMEnt-Health (adaptive trishaws), HAWK WORKS Connect (volunteer coordination software), ARCH (Mayo Clinic Health System), RESULTS (support for unsheltered residents), and HEAT (heat-exchanger alignment for Chart Energy and Chemical).
 - **It is not a Lockheed Martin program.** The Skunk Works connection is inspiration for a nickname, nothing more.
 - **In this organization**, HAWK WORKS is written in two words, all capitals, matching the University's usage. `HawkWorks`, `HAWKWORKS`, and `Hawk Works` are earlier informal spellings kept only in quotations and historical notes. The GitHub organization and repository URLs remain lowercase (`viterbo-hawkworks`, `hawkworks-handbook`).
+- **This GitHub organization is for all HAWK WORKS projects**, not only the drone and avionics stream. The ELeMEnt-Health trishaw, the Skinner box, and future projects belong here alongside the aircraft.
 
 ## Program summary (official)
 

@@ -6,7 +6,10 @@
 |---|---|
 | **HAWK WORKS** | Viterbo University's interdisciplinary innovation and capstone program, and the brand under which Viterbo engineering projects are built. Official styling: two words, all capitals. |
 | **Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success** | The official expansion of the HAWK WORKS acronym. |
-| **HAWK WORKS drone stream** | The drone and avionics projects within HAWK WORKS that are documented in this GitHub organization. |
+| **HAWK WORKS project stream** | A distinct line of HAWK WORKS work with its own repository or repositories. The drone and avionics stream is documented now; the ELeMEnt-Health trishaw, Skinner box, and future projects belong in this organization too. |
+| **HAWK WORKS drone stream** | The drone and avionics projects within HAWK WORKS: the HW-400–HW-800 fleet, Payload Standard, Pixhawk 6X reference, and avionics-plate PCB. |
+| **ELeMEnt-Health** | Experiential Learning for Multidisciplinary Entrepreneurship in Healthcare — the HAWK WORKS trishaw project with nursing, business, and engineering students and community partners such as Bethany St. Joseph Corporation. Project records are to be added to this organization. |
+| **Skinner box** | HAWK WORKS project; details, team, and records are TBC and will be added to this organization. |
 | **Skunk Works** | Lockheed Martin's official pseudonym for its Advanced Development Programs, the small, autonomous team behind aircraft such as the U-2, SR-71, and F-117. The inspiration for the HAWK WORKS nickname; HAWK WORKS is not affiliated with Lockheed Martin. |
 | **V-Hawks / V-Hawk** | Viterbo University's athletics teams and mascot (Vic the V-Hawk). Always hyphenated and capitalized. The official V-Hawk mascot appears in the HAWK WORKS marks. |
 | **HawkWorks / HAWKWORKS / Hawk Works** | Earlier informal spellings of HAWK WORKS found in old material and initial drafts. Historical only; use **HAWK WORKS** in new prose. |
