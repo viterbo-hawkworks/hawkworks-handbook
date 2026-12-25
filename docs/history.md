@@ -35,7 +35,7 @@ Three different student teams each produced one aircraft, so the three examples 
 
 The project introduced or required:
 
-- the combined **payload & avionics plate standards** — see [`avionics-standards`](https://github.com/viterbo-hawkworks/avionics-standards);
+- the new **Payload Standard** (which includes the Avionics Plate) — see [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard);
 - an upgrade of the flight controller to the **Pixhawk 6X**;
 - an unfinished KiCad **avionics plate PCB** intended to act as both the Pixhawk 6X carrier and the avionics plate — see [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate).
 

@@ -10,8 +10,8 @@
    Which computer, account, or drive holds the project? What state is it in (schematic only, layout in progress, ERC/DRC status)? Has a board ever been ordered?
 3. **Where is the hardware?**
    Location, condition, and custodian for each aircraft and for the HW-602 parts. See [Where is everything](where-is-everything.md).
-4. **What exactly did the payload standard require?** — **Documented** in [`avionics-standards` Part A](https://github.com/viterbo-hawkworks/avionics-standards/blob/main/standard.md#part-a-bottom-plate-and-payload-interface) (Bottom Plate 380 × 480 × 3 mm, 41-point diagonal grid, connector cut-outs, stack and hardware). Still open: material/process, purpose of the hole patterns/cut-outs, how the plate attaches to the airframe.
-5. **What exactly did the avionics plate standard require?** — **Documented** in [`avionics-standards` Part B](https://github.com/viterbo-hawkworks/avionics-standards/blob/main/standard.md#part-b-avionics-plate) (rounded diamond 210 × 210 × 3 mm, cut-outs, holes, 11 mm stack on four sleeves/standoffs). Still open: material/process, purpose of the hole patterns/cut-outs, relation to the KiCad carrier PCB (files not yet uploaded).
+4. **What exactly did the payload standard require?** — **Documented** in [`payload-standard` Part A](https://github.com/viterbo-hawkworks/payload-standard/blob/main/standard.md#part-a-bottom-plate-and-payload-interface) (Bottom Plate 380 × 480 × 3 mm, 41-point diagonal grid, connector cut-outs, stack and hardware). Still open: material/process, purpose of the hole patterns/cut-outs, how the plate attaches to the airframe.
+5. **What exactly did the avionics plate standard require?** — **Documented** in [`payload-standard` Part B](https://github.com/viterbo-hawkworks/payload-standard/blob/main/standard.md#part-b-avionics-plate) (rounded diamond 210 × 210 × 3 mm, cut-outs, holes, 11 mm stack on four sleeves/standoffs). Still open: material/process, purpose of the hole patterns/cut-outs, relation to the KiCad carrier PCB (files not yet uploaded).
 
 ## History and naming
 

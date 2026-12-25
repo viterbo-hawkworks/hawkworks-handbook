@@ -21,7 +21,7 @@ This record only works if the people who were there add what they know. You do n
 | Kind of information | Where |
 |---|---|
 | Facts about one aircraft (build, repairs, config, history, photos) | That aircraft's repo (`hw-610`, etc.) |
-| Rules or interfaces shared across aircraft (payload, avionics plate) | `avionics-standards` (combined standard) |
+| Rules or interfaces shared across aircraft (payload, avionics plate) | `payload-standard` |
 | The PCB design files, schematic changes, BOM, fab outputs | `avionics-plate` |
 | Program-wide history, naming, custody, people, "where is X" | `hawkworks-handbook` |
 | Raw unsorted dumps of old files | Planned `hawkworks-archive` repo; link from the curated repos |
