@@ -1,10 +1,20 @@
 # Naming
 
-**Source note:** The naming rule below is as stated by Jon Fortney (alumnus) on 2026-12-25. The decoding of individual designations into prop count / class / unit follows that rule plus what is known about each aircraft; entries marked **[TBC]** need confirmation from original records. See [Provenance](provenance.md).
+**Source note:** The program name, acronym, and official styling come from Viterbo University's HAWK WORKS page and the Viterbo Brand Guidelines (2021). The aircraft designation rule is as stated by Jon Fortney (alumnus) on 2026-12-25. The decoding of individual designations into prop count / class / unit follows that rule plus what is known about each aircraft; entries marked **[TBC]** need confirmation from original records. See [Provenance](provenance.md).
 
-## The rule
+## The program name
 
-HawkWorks aircraft designations use **`HW-`** (for HawkWorks) followed by **three digits**:
+- **Official name:** **HAWK WORKS** — two words, all capitals, with a space. This is the University's styling and the style used across these repositories.
+- **Full name / acronym:** **Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success (HAWK WORKS)**.
+- **Origin:** a nickname from Richard Harned, inspired by Lockheed's Skunk Works and Viterbo's V-Hawks; the backronym came later. See [Name origin](name-origin.md).
+- **Earlier / informal spellings:** `HawkWorks`, `HAWKWORKS`, and `Hawk Works` appear in older material and in the original 2026-12-25 drafts of these repositories. Treat them as historical spellings; do not use them in new prose.
+- **Code and URLs:** the GitHub organization is `viterbo-hawkworks` and repository names are lowercase (`hawkworks-handbook`, `hw-610`, `payload-standard`). Lowercase is for machine identifiers, not prose.
+- **"Hawks" and "V-Hawks":** Viterbo's athletics teams are the **V-Hawks** (always hyphenated, capital H). The mascot is **Vic the V-Hawk**; V-Hawk is always hyphenated and capitalized. Do not call the engineering program "the Hawks" as a substitute for HAWK WORKS.
+- **"Skunk Works":** Lockheed Martin's official pseudonym for its Advanced Development Programs. Use it only to explain the nickname's origin; it is not part of the HAWK WORKS name.
+
+## Aircraft designation rule
+
+HAWK WORKS aircraft designations use **`HW-`** (for HAWK WORKS) followed by **three digits**:
 
 ```
 HW-xyz
@@ -16,7 +26,7 @@ HW-xyz
 
 In plain words, as originally given:
 
-> "HW for hawkworks, first digit is prop number, second digit is airframe class, third digit is number in that class."
+> "HW for HAWK WORKS, first digit is prop number, second digit is airframe class, third digit is number in that class."
 
 So a designation reads **`HW-<props><class><unit>`**.
 
@@ -43,10 +53,11 @@ Whether "first digit = prop number" means literally the number of propellers (as
 ## Earlier names
 
 - **AV-500** — one possible earlier designation used before `HW` numbering settled. Exact aircraft, meaning, and whether it was ever official: **[TBC]**.
-- The program name appears written as **HAWKWORKS**, **HawkWorks**, or similar; this organization uses **HawkWorks** in prose and lowercase `viterbo-hawkworks` in URLs.
 
 ## Rules of thumb for new documentation
 
-- Write designations with the hyphen and uppercase: `HW-610`, not `hw610` or `HW610` (repository names are lowercase: `hw-610`).
-- When a designation is uncertain, write it with a question mark and record the uncertainty in the relevant repository rather than guessing.
+- Write **HAWK WORKS** in prose and in headings. Write `viterbo-hawkworks` only for the GitHub organization or URLs.
+- Write aircraft designations with the hyphen and uppercase: `HW-610`, not `hw610` or `HW610` (repository names are lowercase: `hw-610`).
+- When a designation or name is uncertain, write it with a question mark and record the uncertainty in the relevant repository rather than guessing.
 - New aircraft should not invent a number until the class definition is recovered — see [Open questions](open-questions.md).
+- Brand naming, colors, and logo rules are in the [brand guide](brand.md).

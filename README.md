@@ -1,31 +1,52 @@
-# HawkWorks Handbook
+<div align="center">
+  <img src="assets/brand/banner.png" alt="HAWK WORKS Handbook — Viterbo University" width="100%">
+</div>
 
-Program-wide record for Viterbo University HawkWorks: what the aircraft were, how they are named, where things are, what is still unclear, and how the org gets handed to Viterbo.
+# HAWK WORKS Handbook
+
+**Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success**
+
+Program-wide record for Viterbo University **HAWK WORKS** and, in detail, the **drone and avionics project stream** within it: what the aircraft were, how they are named, where things are, what is still unclear, and how the organization is handed over to Viterbo.
+
+## What HAWK WORKS is
+
+HAWK WORKS is **Viterbo University's interdisciplinary innovation and capstone program** and the brand under which Viterbo engineering projects are built. Students and faculty from disciplines across campus come together to identify areas in need of innovation — particularly in healthcare — design and construct solutions, and elevate projects into commercialized products so their impact can reach more people.
+
+HAWK WORKS projects sit inside the engineering, applied math and analytics, and computer science Design Capstone course sequences, with University Studies (UNST) courses running in parallel for students from other majors. Teams set short-term goals, run team reviews, evaluate one another's teamwork, and present their work to local engineers, nurse practitioners, and business professionals. The program was co-founded by **Dr. Emily Vanderfleet** and **Mr. Richard C. Harned**.
+
+The name began as a nickname from **Richard Harned**, a retired Viterbo engineering professor with a Navy test-pilot and engineering background, inspired by Lockheed's **Skunk Works**. At Viterbo, home of the **V-Hawks**, "Hawk" + "Works" stuck; the formal backronym came later. Read the full story in [Name origin](docs/name-origin.md) and the official program summary on [Viterbo's HAWK WORKS page](https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works).
+
+> **Scope of this GitHub organization.** These repositories preserve the **drone and avionics project stream** of HAWK WORKS — the payload standard, the Pixhawk carrier work, and the HW-400 through HW-800 aircraft. HAWK WORKS itself is broader than drones. The organization is maintained by alumni as an interim custodian and is **not yet an official Viterbo University account**; see [OWNERSHIP.md](OWNERSHIP.md).
 
 ## Start here
 
-- [History](docs/history.md) — the aircraft and how the program got to the third-year HW-6XX project
-- [Fleet register](docs/fleet-register.md) — every known airframe and its repo
-- [Where is everything](docs/where-is-everything.md) — repo map, hardware custody, sources still to check
-- [Open questions](docs/open-questions.md) — gaps worth filling in
-- [How to contribute](docs/how-to-contribute.md) — corrections, files, sources
-- [Ownership and handover](OWNERSHIP.md) — interim custodian and how Viterbo takes over
-- [Decisions](docs/decisions/README.md) and [Provenance](docs/provenance.md)
+| Page | What it covers |
+|---|---|
+| [Name origin](docs/name-origin.md) | The Skunk Works nickname, the official acronym, what HAWK WORKS is, and the official program summary |
+| [Brand guide](docs/brand.md) | HAWK WORKS name style, Viterbo colors, typography, V-Hawk mascot rules, README and 3D-viewer branding |
+| [History](docs/history.md) | HAWK WORKS background and the aircraft from the early fleet to the third-year HW-6XX project |
+| [Fleet register](docs/fleet-register.md) | Every known airframe and its repository |
+| [Where is everything](docs/where-is-everything.md) | Repository map, hardware custody, sources still to check |
+| [Open questions](docs/open-questions.md) | Gaps worth filling in |
+| [How to contribute](docs/how-to-contribute.md) | Corrections, files, sources |
+| [Ownership and handover](OWNERSHIP.md) | Interim custodian and how Viterbo takes over |
+| [Decisions](docs/decisions/README.md) and [Provenance](docs/provenance.md) | Why things are the way they are, and where the information came from |
 
-## Quick history
+## Quick history of the drone stream
 
-- HawkWorks is Viterbo's student drone program.
-- Year 1: two drone teams built **HW-600** and **HW-800**. The payload team ("Team Guppy") had to support two different hardware setups — that friction led to the Payload Standard.
-- Then came **HW-601** (HW-600's twin), **HW-400 / HW-401** (training quadcopters), and **HW-602** (parts only, never built).
-- Year 3: three teams rebuilt the HW-600s into **HW-610**, **HW-620**, and **HW-630**, with the new **Payload Standard**, a move to the Pixhawk 6X, and an unfinished KiCad carrier PCB. Jon Fortney was student instructor for the drone section of third-year systems engineering.
-- Earlier names may include **AV-500** — details still TBC.
+- HAWK WORKS grew out of Viterbo's engineering capstone work; its first publicly listed projects (2021–22) were **ELeMEnt-Health** and **BE-SAFE**, followed by **HAWK WORKS Connect**, **ARCH**, **RESULTS**, and **HEAT**. The drone fleet is one project stream in that program.
+- In the first year of the drone stream, two teams built **HW-600** and **HW-800** to different requirements. The payload team ("Team Guppy") had to support two different hardware setups — friction that led to the Payload Standard.
+- Later came **HW-601** (HW-600's twin), **HW-400 / HW-401** (training quadcopters), and **HW-602** (parts only, never built).
+- In the third-year project, three teams rebuilt the HW-600s into **HW-610**, **HW-620**, and **HW-630** to the new **Payload Standard**, moving to the **Pixhawk 6X**. The project also started the unfinished KiCad carrier PCB. Jon Fortney was student instructor for the drone section of third-year systems engineering.
+- An earlier **AV-500** designation may exist — details are still TBC.
 
 ## Repositories
 
 | Repo | Contents |
 |---|---|
-| [`hawkworks-handbook`](https://github.com/viterbo-hawkworks/hawkworks-handbook) | This repo: history, naming, fleet register, custody, open questions, handover |
-| [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Payload Standard (Bottom Plate / payload interface + Avionics Plate): spec, original Fusion 360 files, Python CAD, exports |
+| [`hawkworks-handbook`](https://github.com/viterbo-hawkworks/hawkworks-handbook) | This repo: program background, naming, brand guide, fleet register, custody, open questions, handover |
+| [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Payload Standard (Bottom Plate / payload interface + Avionics Plate): spec, original Fusion 360 files, Python CAD, exports, [3D viewer](https://viterbo-hawkworks.github.io/payload-standard/) |
+| [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) | Pixhawk 6X / PAB carrier reference, pinouts, official CAD, [3D viewer](https://viterbo-hawkworks.github.io/pixhawk-6x-reference/) |
 | [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Unfinished KiCad Pixhawk 6X carrier PCB (KiCad files not uploaded yet) |
 | [`hw-600`](https://github.com/viterbo-hawkworks/hw-600), [`hw-601`](https://github.com/viterbo-hawkworks/hw-601), [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Early 6-prop class-0 aircraft, twin, and unbuilt parts project |
 | [`hw-400`](https://github.com/viterbo-hawkworks/hw-400), [`hw-401`](https://github.com/viterbo-hawkworks/hw-401) | Training quadcopters |
@@ -34,11 +55,25 @@ Program-wide record for Viterbo University HawkWorks: what the aircraft were, ho
 
 ## Keeping it useful
 
-- Airframe-specific facts go in that airframe's repo; rules shared across the fleet go in `payload-standard`; program-wide notes go here.
+- Airframe-specific facts go in that airframe's repository; rules shared across the fleet go in `payload-standard`; program-wide notes go here.
+- Write **HAWK WORKS** in prose (two words, capitals); lowercase `hawkworks` stays in URLs, repo names, and filenames. See the [brand guide](docs/brand.md).
 - Leave **TBC** where something is unknown rather than guessing.
 - Record why a choice was made when it will matter later (see [docs/decisions](docs/decisions/README.md)).
 - When correcting something, add the correction and date instead of silently overwriting the old claim.
 
 ## License
 
-No license chosen yet; see [OWNERSHIP.md](OWNERSHIP.md).
+No license has been chosen yet; see [OWNERSHIP.md](OWNERSHIP.md). The Viterbo University name, V-Hawk mascot, logos, and HAWK WORKS name are Viterbo University trademarks and are not licensed with the repository content; see the [brand guide](docs/brand.md#trademarks-and-permissions).
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/viterbo-university-logo-white.png">
+    <img src="assets/brand/viterbo-university-logo.png" width="140" alt="Viterbo University">
+  </picture>
+</p>
+<p align="center">
+  <sub><strong>HAWK WORKS</strong> · Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success<br>
+  Viterbo University · La Crosse, Wisconsin · <a href="https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works">Program page</a> · <a href="https://github.com/viterbo-hawkworks">Organization</a></sub>
+</p>

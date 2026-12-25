@@ -19,24 +19,31 @@
 7. **What distinguishes an "airframe class" (second digit)?** Was it physical configuration, mission, team, or something else? What made HW-610, HW-620, and HW-630 different classes?
 8. **Which aircraft were rebuilt into HW-610/620/630?** All three from original HW-600 airframes, or some new airframes?
 9. **What were the build dates and order of the early fleet?** HW-600/800 → HW-601, HW-400/401, HW-602?
-10. **Was any later HawkWorks aircraft or project started after the HW-6XX third-year project?**
+10. **Was any later HAWK WORKS drone aircraft or project started after the HW-6XX third-year project?**
+11. **Who first wrote out the HAWK WORKS acronym?** The public 2021 poster lists Dr. Emily Vanderfleet and Mr. Richard C. Harned with the HAWK WORKS title; who proposed the exact wording "Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success" is TBC.
+12. **When did the nickname become the official name, and were there earlier logo versions?** The original HAWK WORKS logos were made by Jon Fortney; earlier drafts, colors, and any approval paperwork are not yet archived.
+13. **Where are the original HAWK WORKS logo source files and University approval records?** The current repository assets are a digital reconstruction. Confirm the official sport-specific lockup with Viterbo Marketing and Communications before handover.
 
 ## Technical records
 
-11. **Pixhawk 6X details:** exact hardware variant, firmware (ArduPilot/PX4), parameter files, and airframe configuration for each aircraft.
-12. **What electronics were on each aircraft?** ESCs, motors, props, batteries, power modules, GPS, radios, payloads, telemetry.
-13. **What was the prior avionics arrangement** before the avionics plate standard and Pixhawk 6X upgrade?
-14. **What happened to the HW-610/620/630 designs after the project?** Were they flown, tested, or judged? Any results?
-15. **What was the payload the standards were written for?**
+14. **Pixhawk 6X details:** exact hardware variant, firmware (ArduPilot/PX4), parameter files, and airframe configuration for each aircraft.
+15. **What electronics were on each aircraft?** ESCs, motors, props, batteries, power modules, GPS, radios, payloads, telemetry.
+16. **What was the prior avionics arrangement** before the avionics plate standard and Pixhawk 6X upgrade?
+17. **What happened to the HW-610/620/630 designs after the project?** Were they flown, tested, or judged? Any results?
+18. **What was the payload the standards were written for?**
 
 ## Program and people
 
-16. **Who was involved?** Advisors, students per year/team, and who should be credited.
-17. **What competition or course was the third-year project part of?**
-18. **What is the current status of the HawkWorks program?** Does it have a GitHub presence, faculty sponsor, or existing storage today?
-19. **Licensing:** what does Viterbo want, and do original contributors agree?
-20. **What should be checked for privacy before publishing?** Student names, grades, personal contact details.
+19. **Who was involved in the drone stream?** Advisors, students per year/team, and who should be credited.
+20. **What competition or course was the third-year project part of?**
+21. **What drone work, if any, is active within HAWK WORKS today?** The University program is active and publicly listed; the current status of the drone stream, its faculty sponsor, and existing storage are TBC.
+22. **Licensing:** what does Viterbo want, and do original contributors agree? This includes the documentation, CAD, and the original HAWK WORKS logo work.
+23. **What should be checked for privacy before publishing?** Student names, grades, personal contact details.
 
 ## Answered
 
-*(none yet)*
+- **What does HAWK WORKS stand for?** **Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success.** Source: [Viterbo HAWK WORKS page](https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works), accessed 2026-12-25. See [Name origin](name-origin.md).
+- **What is HAWK WORKS?** Viterbo University's interdisciplinary innovation and capstone program, spanning engineering, applied math and analytics, computer science, and University Studies, with projects across many disciplines. The drone fleet is one project stream within it, not the whole program. See [Name origin](name-origin.md) and [History](history.md).
+- **Where did the name come from?** It began as a nickname from Richard Harned, inspired by Lockheed's Skunk Works and Viterbo's V-Hawks; the formal backronym came later. The nickname origin is alumnus recollection; the acronym is confirmed by the University. See [Name origin](name-origin.md).
+- **Who founded HAWK WORKS?** Public Viterbo materials list **Dr. Emily Vanderfleet** and **Mr. Richard C. Harned** with the program, and a 2024 Lumen article describes Harned as a co-founder. The full founding roster beyond these two is TBC.
+- **How is the name styled?** **HAWK WORKS**, two words, all capitals, per the University's usage. Lowercase `viterbo-hawkworks` is kept for the GitHub organization and URLs. See [Naming](naming.md) and the [brand guide](brand.md).

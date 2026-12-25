@@ -1,14 +1,14 @@
 # Ownership and Handover
 
 **Interim custodian:** Jon Fortney ([@jon-fortneyengineering](https://github.com/jon-fortneyengineering))
-**Intended home:** Viterbo University (HawkWorks program)
+**Intended home:** Viterbo University (HAWK WORKS program)
 **Created:** 2026-12-25
 
-This GitHub organization (`viterbo-hawkworks`) was created by an alumnus so the HawkWorks record could stop depending on any one person's memory or hard drive. It is **not yet an official Viterbo University repository** and has no formal relationship with the university at this time.
+This GitHub organization (`viterbo-hawkworks`) was created by an alumnus so the HAWK WORKS drone-record could stop depending on any one person's memory or hard drive. It is **not yet an official Viterbo University repository** and has no formal relationship with the university at this time. HAWK WORKS itself is Viterbo University's interdisciplinary innovation and capstone program; this organization preserves its drone and avionics project stream.
 
 ## What we want to happen
 
-Viterbo (a faculty advisor, the HawkWorks program, or university IT) takes ownership of this organization and its repositories, with as little friction as possible. Until then Jon acts as interim custodian and will add Viterbo people as owners or maintainers as soon as they are identified.
+Viterbo (a faculty advisor, the HAWK WORKS program, or university IT) takes ownership of this organization and its repositories, with as little friction as possible. Until then Jon acts as interim custodian and will add Viterbo people as owners or maintainers as soon as they are identified.
 
 ## How handover works on GitHub
 
@@ -42,12 +42,14 @@ GitHub does not offer a single "transfer this organization" button for free or t
 - No license has been selected yet. The content is a mix of alumni recollection and (eventually) student work created at Viterbo, so the license should be chosen with Viterbo and, where needed, the original contributors.
 - Suggested starting point for discussion (not a decision): open licenses for written documentation and hardware design files once the owners agree.
 - Design files, reports, and photos contributed later should record who created them and under what permissions they are posted.
+- **Brand assets are separate from content licensing.** The Viterbo University name, V-Hawk mascot, University logos, and the HAWK WORKS name are Viterbo University trademarks. The repository brand kit reconstructs the HAWK WORKS lockup from the 2021 Viterbo Brand Guidelines for this interim record; it is not offered under an open license and should be reviewed by Viterbo Marketing and Communications before handover. See [`docs/brand.md`](docs/brand.md).
 
 ## What Viterbo needs to do
 
 - Tell us who the maintainer/owner account(s) should be (faculty advisor, program account, or IT-managed org).
 - Say whether Viterbo IT wants to bring the org under a university GitHub Enterprise.
 - Decide the licensing/notice policy for student work.
+- Review and approve (or replace) the HAWK WORKS repository brand assets and confirm the use of Viterbo and V-Hawk marks.
 - Keep this file updated when ownership changes.
 
 ## Contact

@@ -1,6 +1,6 @@
 # Decisions (ADRs)
 
-Short records of decisions that affect the HawkWorks record or repositories, so future students can see **why** things are the way they are.
+Short records of decisions that affect the HAWK WORKS record or repositories, so future students can see **why** things are the way they are.
 
 ## Format
 
@@ -27,4 +27,5 @@ What gets easier, what gets harder, what needs follow-up?
 
 | ADR | Title | Status |
 |---|---|---|
-| [0001](0001-organization-home-and-name.md) | Create the Viterbo HawkWorks GitHub organization as an interim, low-friction home | Accepted |
+| [0001](0001-organization-home-and-name.md) | Create the Viterbo HAWK WORKS GitHub organization as an interim, low-friction home | Accepted |
+| [0002](0002-adopt-viterbo-brand-identity.md) | Adopt the Viterbo HAWK WORKS identity across repositories, READMEs and 3D viewers | Accepted (2026-12-25) |

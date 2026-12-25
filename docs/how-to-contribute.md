@@ -14,6 +14,7 @@ This record only works if the people who were there add what they know. You do n
 - **Add a source and date.** Example: "From the 2022 PDR slides, provided by X on 2026-12-25."
 - **Keep old claims when correcting them.** Add the correction with a date instead of deleting the old statement, e.g. "2027-01-10: corrected prop count — earlier entry was wrong."
 - **Use TBC when unsure.** A blank is easier to fix than a confident wrong number.
+- **Write HAWK WORKS, not HawkWorks.** Two words, all capitals, in prose; lowercase `hawkworks` stays in URLs, repo names, and filenames. See the [brand guide](brand.md).
 - **Don't publish private information.** No student IDs, grades, personal phone numbers, or contact details without the person's permission. Get agreement before posting photos with identifiable people.
 
 ## Where things go
@@ -23,7 +24,8 @@ This record only works if the people who were there add what they know. You do n
 | Facts about one aircraft (build, repairs, config, history, photos) | That aircraft's repo (`hw-610`, etc.) |
 | Rules or interfaces shared across aircraft (payload, avionics plate) | `payload-standard` |
 | The PCB design files, schematic changes, BOM, fab outputs | `avionics-plate` |
-| Program-wide history, naming, custody, people, "where is X" | `hawkworks-handbook` |
+| Program-wide history, naming, brand, custody, people, "where is X" | `hawkworks-handbook` |
+| Brand assets, banner requests, naming questions | `hawkworks-handbook/assets/brand/` and its [brand guide](brand.md) |
 | Raw unsorted dumps of old files | Planned `hawkworks-archive` repo; link from the curated repos |
 
 ## Suggested folders once files start arriving

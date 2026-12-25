@@ -6,11 +6,11 @@
 
 | Repository | Status | What should live there |
 |---|---|---|
-| [`.github`](https://github.com/viterbo-hawkworks/.github) | Live | Organization profile / front page |
-| [`hawkworks-handbook`](https://github.com/viterbo-hawkworks/hawkworks-handbook) | Live | Program history, naming, fleet register, custody, open questions, handover |
-| [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Live | Payload Standard (includes the Avionics Plate): spec, original Fusion 360 files, build123d model, STEP/STL exports |
+| [`.github`](https://github.com/viterbo-hawkworks/.github) | Live | Organization profile / front page and its brand assets |
+| [`hawkworks-handbook`](https://github.com/viterbo-hawkworks/hawkworks-handbook) | Live | Program background, history, naming, brand guide, fleet register, custody, open questions, handover |
+| [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Live | Payload Standard (includes the Avionics Plate): spec, original Fusion 360 files, build123d model, STEP/STL exports, 3D viewer |
 | [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Stub | The unfinished KiCad Pixhawk 6X carrier PCB and its design log — KiCad files not yet uploaded |
-| [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) | Compiled (2026-12-25) | Pixhawk 6X module + PAB carrier reference: X1/X2 pinouts, mechanical placement, baseboard blocks, stock baseboard pinouts, official-source links |
+| [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) | Live | Pixhawk 6X module + PAB carrier reference: X1/X2 pinouts, mechanical placement, baseboard blocks, stock baseboard pinouts, official-source links, 3D viewer |
 | [`hw-600`](https://github.com/viterbo-hawkworks/hw-600) | Stub | Everything specific to HW-600 |
 | [`hw-601`](https://github.com/viterbo-hawkworks/hw-601) | Stub | Everything specific to HW-601 |
 | [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Stub | Planned design and parts inventory for the unbuilt HW-602 |
@@ -21,6 +21,7 @@
 | [`hw-630`](https://github.com/viterbo-hawkworks/hw-630) | Stub | Everything specific to HW-630 |
 | [`hw-800`](https://github.com/viterbo-hawkworks/hw-800) | Stub | Everything specific to HW-800 |
 | `hawkworks-archive` *(planned)* | Not created | Raw, unmodified dumps of old files, scans, photos, and exports, kept separate from curated docs |
+| `avionics-plate-standard` | Archived | Redirect to `payload-standard`; the Avionics Plate is Part B of the Payload Standard |
 
 ### How to choose where something goes
 
@@ -28,8 +29,17 @@
 - **Rule or interface shared across aircraft (payload mounting, avionics plate layout)?** → `payload-standard`.
 - **The carrier PCB itself (schematic, layout, BOM, fab outputs)?** → `avionics-plate`.
 - **Third-party hardware reference the carrier is designed against (Pixhawk 6X, PAB bus, baseboard pinouts)?** → `pixhawk-6x-reference`.
-- **Program-wide history, naming, custody, people, or "where is X"?** → this handbook.
+- **Program-wide history, naming, brand, custody, people, or "where is X"?** → this handbook.
 - **Raw material straight from a drive/email/scanner, not yet sorted?** → the planned archive repo; link it from the relevant repo afterwards.
+
+## Brand assets
+
+| Asset | Where | Notes |
+|---|---|---|
+| HAWK WORKS banners, lockups, V-Hawk mascot, favicon, Viterbo University signatures | `assets/brand/` in each repo; canonical kit in this handbook's [`assets/brand/`](../assets/brand/) | Reconstructed from the 2021 Viterbo Brand Guidelines for these repositories; see the [brand guide](brand.md) |
+| Organization profile banner and signatures | [`.github/profile/assets/brand/`](https://github.com/viterbo-hawkworks/.github/tree/main/profile/assets/brand) | Used by the organization profile README |
+| Original HAWK WORKS logo source files (pre-reconstruction) | **TBC** — not yet recovered | Jon Fortney made the original logos; earlier drafts, source files, and University approval records still need to be archived |
+| Viterbo University official logo files | <https://www.viterbo.edu/logos> (Viterbo login required) | The copies here were taken from the public 2021 brand guidelines PDF for this record; Viterbo Marketing and Communications owns the official source files |
 
 ## Physical hardware and files — current custody
 
@@ -52,11 +62,11 @@
 
 ## Known sources to recover from
 
-These are places the missing material is likely to exist. None have been searched or recovered yet as of 2026-12-25.
+These are places the missing material is likely to exist. None have been searched or recovered yet as of 2026-12-25 unless noted.
 
 - [ ] Jon Fortney's old Viterbo Google account / Drive (or other alumni accounts)
 - [ ] Viterbo email attachments and shared drives
-- [ ] HawkWorks faculty advisor(s) and program files
+- [ ] HAWK WORKS faculty advisor(s) and program files
 - [ ] Old team members (roster not yet recorded)
 - [ ] Lab storage, shelves, and parts bins
 - [ ] Old laptops / desktops / SD cards / flight controllers
@@ -64,9 +74,10 @@ These are places the missing material is likely to exist. None have been searche
 - [ ] Course sites (e.g. Moodle/Canvas) and submitted reports/slides
 - [ ] Photos and videos from build sessions, tests, and competitions
 - [ ] Old GitHub accounts or repos created by individual students
+- [ ] Original HAWK WORKS logo files, brand approvals, and the official University logo package
 
 When material is found, add a row to the table above and put the files in the right repository (or the archive repo) with a note in its provenance section saying where it came from and who provided it.
 
 ## People and roles
 
-**Not yet recorded.** A table of known alumni, faculty, and current students — with what they worked on and how to reach them — is needed. Only add people who are happy to be listed publicly.
+**Partly recorded.** HAWK WORKS was co-founded by **Dr. Emily Vanderfleet** and **Mr. Richard C. Harned**; Jon Fortney is the interim custodian of this organization and was a student instructor for the drone section of third-year systems engineering. A fuller table of known alumni, faculty, and current students — with what they worked on and how to reach them — is still needed. Only add people who are happy to be listed publicly.

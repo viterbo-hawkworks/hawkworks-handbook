@@ -1,4 +1,4 @@
-# 0001 — Create the Viterbo HawkWorks GitHub organization as an interim, low-friction home
+# 0001 — Create the Viterbo HAWK WORKS GitHub organization as an interim, low-friction home
 
 - **Date:** 2026-12-25
 - **Status:** Accepted
@@ -6,7 +6,7 @@
 
 ## Context
 
-HawkWorks projects have been hard to continue because the next cohort cannot find what exists, what state it is in, or why past decisions were made. There was no shared GitHub home for the program. Some past students are working on HawkWorks projects again, including reviving an earlier one.
+HAWK WORKS projects have been hard to continue because the next cohort cannot find what exists, what state it is in, or why past decisions were made. There was no shared GitHub home for the program. Some past students are working on HAWK WORKS projects again, including reviving an earlier one.
 
 There is not yet a known Viterbo GitHub account or faculty sponsor to own the organization, and waiting for the university risks the work never starting. GitHub also has no single "transfer organization" action for free/team orgs, so the organization should be structured so that handover to Viterbo is cheap whenever it happens.
 
