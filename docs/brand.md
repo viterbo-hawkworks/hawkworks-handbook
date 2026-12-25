@@ -127,7 +127,8 @@ Every repository README opens with its `assets/brand/banner.png` and closes with
 
 Banner eyebrows and subtitles follow the repository type:
 
-- Aircraft: `HAWK WORKS · AIRCRAFT RECORD`
+- Airframe class repo: `HAWK WORKS · AIRFRAME CLASS`
+- Individual aircraft unit folder inside a class repo: `HAWK WORKS · AIRCRAFT RECORD`
 - Standards and references: `HAWK WORKS · ENGINEERING STANDARD` or `ENGINEERING REFERENCE`
 - Program: `VITERBO UNIVERSITY · HAWK WORKS`
 
