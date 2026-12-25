@@ -13,6 +13,7 @@
 | **HW-xyz** | Aircraft designation: `HW-` + propeller count digit + airframe class digit + unit-in-class digit. See [Naming](naming.md). |
 | **AV-500** | Possible earlier designation used before `HW-` numbering; exact aircraft and meaning TBC. |
 | **Airframe class** | The second digit of an HW designation; groups related airframes. What defines a class is TBC. |
+| **Airframe class repo** | One GitHub repository per airframe class, named `hw-<props><class>x` (e.g. `hw-60x`); each aircraft in the class has a unit folder named with its full designation (e.g. `hw-600/`). |
 | **HW-6XX** | Shorthand for the six-propeller HAWK WORKS aircraft family (HW-600/601/602 and the third-year HW-610/620/630). |
 | **HW-600 / HW-601 / HW-602** | Early hexacopter class 0 airframes: original, twin, and never-built parts project. |
 | **HW-400 / HW-401** | Quadcopter training aircraft. |

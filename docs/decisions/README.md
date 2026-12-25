@@ -29,3 +29,4 @@ What gets easier, what gets harder, what needs follow-up?
 |---|---|---|
 | [0001](0001-organization-home-and-name.md) | Create the Viterbo HAWK WORKS GitHub organization as an interim, low-friction home | Accepted |
 | [0002](0002-adopt-viterbo-brand-identity.md) | Adopt the Viterbo HAWK WORKS identity across repositories, READMEs and 3D viewers | Accepted (2026-12-25) |
+| [0003](0003-one-repo-per-airframe-class.md) | One repository per airframe class, not per aircraft | Accepted (2026-12-25) |

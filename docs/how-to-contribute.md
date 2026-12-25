@@ -21,7 +21,7 @@ This record only works if the people who were there add what they know. You do n
 
 | Kind of information | Where |
 |---|---|
-| Facts about one aircraft (build, repairs, config, history, photos) | That aircraft's repo (`hw-610`, etc.) |
+| Facts about one aircraft (build, repairs, config, history, photos) | That aircraft's folder inside its class repo (e.g. `hw-60x/hw-600/`, `hw-61x/hw-610/`) |
 | Rules or interfaces shared across aircraft (payload, avionics plate) | `payload-standard` |
 | The PCB design files, schematic changes, BOM, fab outputs | `avionics-plate` |
 | Program-wide history, naming, brand, custody, people, "where is X" | `hawkworks-handbook` |
@@ -30,7 +30,7 @@ This record only works if the people who were there add what they know. You do n
 
 ## Suggested folders once files start arriving
 
-Repositories start as a single README. When real material arrives, use predictable folders:
+Airframe class repositories have one folder per aircraft (for example `hw-60x/hw-600/`); put aircraft-specific folders inside that aircraft's folder, and class-wide notes in the repo root README. Other repositories start as a single README; when real material arrives, use predictable folders:
 
 ```
 docs/          notes, reports, decisions, provenance

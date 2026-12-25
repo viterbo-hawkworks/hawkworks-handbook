@@ -11,21 +11,20 @@
 | [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Live | Payload Standard (includes the Avionics Plate): spec, original Fusion 360 files, build123d model, STEP/STL exports, 3D viewer |
 | [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Stub | The unfinished KiCad Pixhawk 6X carrier PCB and its design log — KiCad files not yet uploaded |
 | [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) | Live | Pixhawk 6X module + PAB carrier reference: X1/X2 pinouts, mechanical placement, baseboard blocks, stock baseboard pinouts, official-source links, 3D viewer |
-| [`hw-600`](https://github.com/viterbo-hawkworks/hw-600) | Stub | Everything specific to HW-600 |
-| [`hw-601`](https://github.com/viterbo-hawkworks/hw-601) | Stub | Everything specific to HW-601 |
-| [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Stub | Planned design and parts inventory for the unbuilt HW-602 |
-| [`hw-400`](https://github.com/viterbo-hawkworks/hw-400) | Stub | Everything specific to HW-400 |
-| [`hw-401`](https://github.com/viterbo-hawkworks/hw-401) | Stub | Everything specific to HW-401 |
-| [`hw-610`](https://github.com/viterbo-hawkworks/hw-610) | Stub | Everything specific to HW-610 |
-| [`hw-620`](https://github.com/viterbo-hawkworks/hw-620) | Stub | Everything specific to HW-620 |
-| [`hw-630`](https://github.com/viterbo-hawkworks/hw-630) | Stub | Everything specific to HW-630 |
-| [`hw-800`](https://github.com/viterbo-hawkworks/hw-800) | Stub | Everything specific to HW-800 |
+| [`hw-40x`](https://github.com/viterbo-hawkworks/hw-40x) | Stub | 4-prop class 0: HW-400 and HW-401 training quadcopters, one folder per aircraft |
+| [`hw-60x`](https://github.com/viterbo-hawkworks/hw-60x) | Stub | 6-prop class 0: HW-600, HW-601, HW-602, one folder per aircraft |
+| [`hw-61x`](https://github.com/viterbo-hawkworks/hw-61x) | Stub | 6-prop class 1: HW-610 third-year team build |
+| [`hw-62x`](https://github.com/viterbo-hawkworks/hw-62x) | Stub | 6-prop class 2: HW-620 third-year team build |
+| [`hw-63x`](https://github.com/viterbo-hawkworks/hw-63x) | Stub | 6-prop class 3: HW-630 third-year team build |
+| [`hw-80x`](https://github.com/viterbo-hawkworks/hw-80x) | Stub | 8-prop class 0: HW-800 early octocopter |
+| `hw-400`, `hw-401`, `hw-600`, `hw-601`, `hw-602`, `hw-610`, `hw-620`, `hw-630`, `hw-800` | Archived | Old per-aircraft repos; redirects to the class repos above |
 | `hawkworks-archive` *(planned)* | Not created | Raw, unmodified dumps of old files, scans, photos, and exports, kept separate from curated docs |
 | `avionics-plate-standard` | Archived | Redirect to `payload-standard`; the Avionics Plate is Part B of the Payload Standard |
 
 ### How to choose where something goes
 
-- **One airframe only?** → that airframe's repo.
+- **One aircraft (build, repairs, config, history, photos)?** → that aircraft's unit folder inside its class repo (for example `hw-60x/hw-600/` or `hw-61x/hw-610/`).
+- **A whole airframe class, or a new unit in an existing class?** → the class repo (`hw-<props><class>x`), one folder per aircraft.
 - **Rule or interface shared across aircraft (payload mounting, avionics plate layout)?** → `payload-standard`.
 - **The carrier PCB itself (schematic, layout, BOM, fab outputs)?** → `avionics-plate`.
 - **Third-party hardware reference the carrier is designed against (Pixhawk 6X, PAB bus, baseboard pinouts)?** → `pixhawk-6x-reference`.

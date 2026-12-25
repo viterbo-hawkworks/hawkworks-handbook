@@ -14,7 +14,7 @@ There is not yet a known Viterbo GitHub account or faculty sponsor to own the or
 
 1. Create a GitHub organization named **`viterbo-hawkworks`** (the name `hawkworks` was already taken by an unrelated GitHub user) on the free plan, owned initially by Jon Fortney's GitHub account (`jon-fortneyengineering`).
 2. Make the documentation repositories **public**, so anyone can read them and future students can find them.
-3. Structure the org as small, single-purpose repositories: a front door (`.github`), this handbook, one repo per airframe, one per standard, and one for the avionics plate PCB.
+3. Structure the org as small, single-purpose repositories: a front door (`.github`), this handbook, one repo per airframe, one per standard, and one for the avionics plate PCB. *(2026-12-25: amended by [ADR 0003](0003-one-repo-per-airframe-class.md) — airframes are now grouped one repo per airframe class, with unit folders inside.)*
 4. Keep the handover cheap:
    - no org-level secrets, org-level projects, GitHub Apps, custom Pages domains, or Packages;
    - every repository self-contained with its own README and provenance;

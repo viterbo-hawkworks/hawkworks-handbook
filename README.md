@@ -48,14 +48,16 @@ The name began as a nickname from **Richard Harned**, a retired Viterbo engineer
 | [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Payload Standard (Bottom Plate / payload interface + Avionics Plate): spec, original Fusion 360 files, Python CAD, exports, [3D viewer](https://viterbo-hawkworks.github.io/payload-standard/) |
 | [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) | Pixhawk 6X / PAB carrier reference, pinouts, official CAD, [3D viewer](https://viterbo-hawkworks.github.io/pixhawk-6x-reference/) |
 | [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Unfinished KiCad Pixhawk 6X carrier PCB (KiCad files not uploaded yet) |
-| [`hw-600`](https://github.com/viterbo-hawkworks/hw-600), [`hw-601`](https://github.com/viterbo-hawkworks/hw-601), [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Early 6-prop class-0 aircraft, twin, and unbuilt parts project |
-| [`hw-400`](https://github.com/viterbo-hawkworks/hw-400), [`hw-401`](https://github.com/viterbo-hawkworks/hw-401) | Training quadcopters |
-| [`hw-610`](https://github.com/viterbo-hawkworks/hw-610), [`hw-620`](https://github.com/viterbo-hawkworks/hw-620), [`hw-630`](https://github.com/viterbo-hawkworks/hw-630) | Third-year team builds |
-| [`hw-800`](https://github.com/viterbo-hawkworks/hw-800) | Early 8-prop aircraft |
+| [`hw-40x`](https://github.com/viterbo-hawkworks/hw-40x) | 4-prop class 0: HW-400 and HW-401 training quadcopters |
+| [`hw-60x`](https://github.com/viterbo-hawkworks/hw-60x) | 6-prop class 0: HW-600, HW-601, and the unbuilt HW-602 |
+| [`hw-61x`](https://github.com/viterbo-hawkworks/hw-61x) | 6-prop class 1: HW-610 third-year team build |
+| [`hw-62x`](https://github.com/viterbo-hawkworks/hw-62x) | 6-prop class 2: HW-620 third-year team build |
+| [`hw-63x`](https://github.com/viterbo-hawkworks/hw-63x) | 6-prop class 3: HW-630 third-year team build |
+| [`hw-80x`](https://github.com/viterbo-hawkworks/hw-80x) | 8-prop class 0: HW-800 early octocopter |
 
 ## Keeping it useful
 
-- Airframe-specific facts go in that airframe's repository; rules shared across the fleet go in `payload-standard`; program-wide notes go here.
+- Each airframe class has one repo (`hw-<props><class>x`); aircraft-specific facts go in that aircraft's unit folder inside the class repo (for example `hw-60x/hw-600/` or `hw-61x/hw-610/`). Rules shared across the fleet go in `payload-standard`; program-wide notes go here.
 - Write **HAWK WORKS** in prose (two words, capitals); lowercase `hawkworks` stays in URLs, repo names, and filenames. See the [brand guide](docs/brand.md).
 - Leave **TBC** where something is unknown rather than guessing.
 - Record why a choice was made when it will matter later (see [docs/decisions](docs/decisions/README.md)).
