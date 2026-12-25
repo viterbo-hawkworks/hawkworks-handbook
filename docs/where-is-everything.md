@@ -8,7 +8,7 @@
 |---|---|---|
 | [`.github`](https://github.com/viterbo-hawkworks/.github) | Live | Organization profile / front page |
 | [`hawkworks-handbook`](https://github.com/viterbo-hawkworks/hawkworks-handbook) | Live | Program history, naming, fleet register, custody, open questions, handover |
-| [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Live | Payload Standard (includes the Avionics Plate): spec, original Fusion 360 files, CadQuery model, STEP/STL exports |
+| [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Live | Payload Standard (includes the Avionics Plate): spec, original Fusion 360 files, build123d model, STEP/STL exports |
 | [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Stub | The unfinished KiCad Pixhawk 6X carrier PCB and its design log — KiCad files not yet uploaded |
 | [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) | Compiled (2026-12-25) | Pixhawk 6X module + PAB carrier reference: X1/X2 pinouts, mechanical placement, baseboard blocks, stock baseboard pinouts, official-source links |
 | [`hw-600`](https://github.com/viterbo-hawkworks/hw-600) | Stub | Everything specific to HW-600 |
