@@ -10,6 +10,7 @@
 | [`hawkworks-handbook`](https://github.com/viterbo-hawkworks/hawkworks-handbook) | Live | Program history, naming, fleet register, custody, open questions, handover |
 | [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Published | Third-year payload standard (includes the Avionics Plate): specification, original Fusion 360 files, CadQuery model, STEP/STL exports |
 | [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Stub | The unfinished KiCad Pixhawk 6X carrier PCB and its design log — KiCad files not yet uploaded |
+| [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) | Compiled (2026-12-25) | Pixhawk 6X module + PAB carrier reference: X1/X2 pinouts, mechanical placement, baseboard blocks, stock baseboard pinouts, official-source links |
 | [`hw-600`](https://github.com/viterbo-hawkworks/hw-600) | Stub | Everything specific to HW-600 |
 | [`hw-601`](https://github.com/viterbo-hawkworks/hw-601) | Stub | Everything specific to HW-601 |
 | [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Stub | Planned design and parts inventory for the unbuilt HW-602 |
@@ -26,6 +27,7 @@
 - **One airframe only?** → that airframe's repo.
 - **Rule or interface shared across aircraft (payload mounting, avionics plate layout)?** → `payload-standard`.
 - **The carrier PCB itself (schematic, layout, BOM, fab outputs)?** → `avionics-plate`.
+- **Third-party hardware reference the carrier is designed against (Pixhawk 6X, PAB bus, baseboard pinouts)?** → `pixhawk-6x-reference`.
 - **Program-wide history, naming, custody, people, or "where is X"?** → this handbook.
 - **Raw material straight from a drive/email/scanner, not yet sorted?** → the planned archive repo; link it from the relevant repo afterwards.
 

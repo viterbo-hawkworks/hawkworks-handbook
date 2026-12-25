@@ -27,6 +27,7 @@ Full details, sources, and open questions are in the links below.
 | `hawkworks-handbook` (this repo) | Program history, naming rules, fleet register, where-is-everything, open questions, ownership and handover |
 | [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Third-year payload standard (includes the Avionics Plate): spec, original Fusion 360 files, Python CAD, STEP/STL exports |
 | [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Stub — KiCad files not yet uploaded: the unfinished KiCad Pixhawk 6X carrier PCB and its design log |
+| [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) | Pixhawk 6X and Pixhawk Autopilot Bus (PAB) reference for the custom carrier: specs, pinouts, carrier design notes, official-source links |
 | [`hw-600`](https://github.com/viterbo-hawkworks/hw-600) | Early 6-prop airframe; basis of the third-year rebuilds |
 | [`hw-601`](https://github.com/viterbo-hawkworks/hw-601) | Twin of HW-600 |
 | [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Never constructed; parts inventory only |
