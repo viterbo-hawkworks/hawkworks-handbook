@@ -10,10 +10,8 @@
    Which computer, account, or drive holds the project? What state is it in (schematic only, layout in progress, ERC/DRC status)? Has a board ever been ordered?
 3. **Where is the hardware?**
    Location, condition, and custodian for each aircraft and for the HW-602 parts. See [Where is everything](where-is-everything.md).
-4. **What exactly did the payload standard require?**
-   Mechanical envelope, mounting pattern, connectors, power, data — see [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard).
-5. **What exactly did the avionics plate standard require?**
-   Plate outline, mounting to the airframe, hole pattern for the flight controller, keep-outs, materials — see [`avionics-plate-standard`](https://github.com/viterbo-hawkworks/avionics-plate-standard).
+4. **What exactly did the payload standard require?** — **Recovered geometry now documented** in [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard/blob/main/standard.md) (Bottom Plate 380×480×3 mm, 41-point diagonal grid, connector cut-outs, stack and hardware). Still open: material/process, purpose of the hole patterns/cut-outs, how the plate attaches to the airframe.
+5. **What exactly did the avionics plate standard require?** — **Recovered geometry now documented** in [`avionics-plate-standard`](https://github.com/viterbo-hawkworks/avionics-plate-standard/blob/main/standard.md) (rounded diamond 210×210×3 mm, cut-outs, holes, 11 mm stack on four sleeves/standoffs). Still open: material/process, purpose of the hole patterns/cut-outs, relation to the unrecovered KiCad carrier PCB.
 
 ## History and naming
 

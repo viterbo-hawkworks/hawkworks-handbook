@@ -25,9 +25,9 @@ Full details, sources, and open questions are in the links below.
 |---|---|
 | [`viterbo-hawkworks/.github`](https://github.com/viterbo-hawkworks/.github) | Organization profile and front page |
 | `hawkworks-handbook` (this repo) | Program history, naming rules, fleet register, where-is-everything, open questions, ownership and handover |
-| [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Third-year payload standard — **draft stub, recovery in progress** |
-| [`avionics-plate-standard`](https://github.com/viterbo-hawkworks/avionics-plate-standard) | Third-year avionics plate standard — **draft stub, recovery in progress** |
-| [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | The unfinished KiCad Pixhawk 6X carrier / avionics plate PCB — **no design files recovered yet** |
+| [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) | Recovered draft — requirements, original Fusion export, Python CAD, exports | Third-year payload standard: Bottom Plate, 41-point grid, stack and hardware |
+| [`avionics-plate-standard`](https://github.com/viterbo-hawkworks/avionics-plate-standard) | Recovered draft — requirements | Third-year avionics plate standard: rounded diamond plate, cut-outs and hole patterns |
+| [`avionics-plate`](https://github.com/viterbo-hawkworks/avionics-plate) | Stub — KiCad files still missing | The unfinished KiCad Pixhawk 6X carrier PCB and its design log |
 | [`hw-600`](https://github.com/viterbo-hawkworks/hw-600) | Early 6-prop airframe; basis of the third-year rebuilds |
 | [`hw-601`](https://github.com/viterbo-hawkworks/hw-601) | Twin of HW-600 |
 | [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Never constructed; parts inventory only |
